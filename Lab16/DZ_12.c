@@ -35,46 +35,62 @@ int main() {
 
 
 
-void fill_matrix(int matrix[N][N]) {
+void fill_matrix(int matrix[N][N]) 
+{
     int r;
     printf("Введите случайное число для заполнения матрицы случ числами\n");
     scanf("%d",&r);
-    for (int i = 0; i < N; i++) {
-        for (int j = 0; j < N; j++) {
+    for (int i = 0; i < N; i++) 
+    {
+        for (int j = 0; j < N; j++) 
+        {
             matrix[i][j] = rand() % r - 20;
         }
     }
 }
 
-void print_matrix(int matrix[N][N]) {
-    for (int i = 0; i < N; i++) {
-        for (int j = 0; j < N; j++) {
+void print_matrix(int matrix[N][N]) 
+{
+    for (int i = 0; i < N; i++) 
+    {
+        for (int j = 0; j < N; j++) 
+        {
             printf("%4d", matrix[i][j]);
         }
         printf("\n");
     }
 }
 
-void replace_signs(int matrix[N][N]) {
-    for (int i = 0; i < N; i++) {
-        for (int j = 0; j < N; j++) {
-            if (matrix[i][j] < 0) {
+void replace_signs(int matrix[N][N]) 
+{
+    for (int i = 0; i < N; i++) 
+    {
+        for (int j = 0; j < N; j++) 
+        {
+            if (matrix[i][j] < 0) 
+            {
                 matrix[i][j] = 0;
             }
-            else if (matrix[i][j] > 0) {
+            else if (matrix[i][j] > 0) 
+            {
                 matrix[i][j] = 1;
             }
         }
     }
 }
 
-void print_lower_triangular(int matrix[N][N]) {
-    for (int i = 0; i < N; i++) {
-        for (int j = 0; j < N; j++) {
-            if (i >= j) {
+void print_lower_triangular(int matrix[N][N]) 
+{
+    for (int i = 0; i < N; i++) 
+    {
+        for (int j = 0; j < N; j++) 
+        {
+            if (i >= j) 
+            {
                 printf("%4d", matrix[i][j]);
             }
-            else {
+            else 
+            {
                 printf("%4d", 0);
             }
         }
